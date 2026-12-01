@@ -6,38 +6,67 @@
       rel="stylesheet"
     />
     <title>My Document</title>
+    <style>
+      body {
+        border: 1px solid black;
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background-color: rgb(18, 11, 81);
+        padding: 20px;
+        font-size: 30px;
+        font-weight: 600;
+        color: white;
+      }
+      #title {
+        padding: 10px;
+        color: rgb(86, 136, 187);
+      }
+
+      #about {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+      }
+
+      #about h1 {
+        color: rgb(86, 136, 187);
+      }
+
+      #about p {
+        font-size: 20px;
+      }
+    </style>
   </head>
 
   <body>
-    <h1>My Name is Khan</h1>
-    <hr />
-    <h2>My name is ALi</h2>
-    <hr />
-    <h3>My name is ALi</h3>
+    <header>WELCOME TO MY WEBSITE</header>
+
+    <p id="title">A beginner HTML project</p>
+
     <hr />
 
-    <p>
-      My Name is <strong>Khan</strong> And I live in <em>America</em>. We want
-      to go for <b>picnic.</b> We want <i>italian</i> food.
-      <mark>Checkout Mark</mark> <del>Deleted</del> <sub>Subscript</sub> and
-      <sup>Superscript</sup>
-      3<sup>2</sup>
-    </p>
+    <div id="about">
+      <h1>About Me</h1>
+      <p>Hello! My name is Ahmad. I am learning web development</p>
+    </div>
+    <hr />
 
-    <!-- Unordered List -->
-    <h2>Unordered List</h2>
-    <ul>
-      <li>item 1</li>
-      <li>item 2</li>
-      <li>item 3</li>
-    </ul>
+    <div>
+      <h1>My skills</h1>
+      <ul>
+        <li>HTML</li>
+        <li>Problem solving</li>
+        <li>Computer skills</li>
+      </ul>
+    </div>
 
-    <!-- Ordered List -->
-    <h2>Ordered List</h2>
-    <ol>
-      <li>item 1</li>
-      <li>item 2</li>
-      <li>item 3</li>
-    </ol>
+    <hr />
+
+    <div>
+      <h1>My favorite websites</h1>
+      <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+    </div>
   </body>
 </html>
